@@ -1,4 +1,6 @@
-Bienvenido a mi titulo del proyecto
+## Bienvenido a mi titulo del proyecto
+![](https://github.com/juanperezu/emprendimento112023/blob/main/juanperezu.png)
+
 Por:
 * Pepito Pérez: Coordinador, Scrum Master
 * Diego T.: Diseñador 
